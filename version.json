@@ -1,10 +1,10 @@
 {
   "app": "IlmBari",
-  "version": 25,
-  "versionCode": 25,
-  "versionName": "v25",
+  "version": 26,
+  "versionCode": 26,
+  "versionName": "v26",
   "apk": "IlmBari.apk",
-  "apkUrl": "https://github.com/rifatautomation-rgb/ilmbari-releases/releases/download/v25/IlmBari.apk",
-  "downloadUrl": "https://github.com/rifatautomation-rgb/ilmbari-releases/releases/download/v25/IlmBari.apk",
-  "releaseUrl": "https://github.com/rifatautomation-rgb/ilmbari-releases/releases/tag/v25"
+  "apkUrl": "https://github.com/rifatautomation-rgb/ilmbari-releases/releases/download/v26/IlmBari.apk",
+  "downloadUrl": "https://github.com/rifatautomation-rgb/ilmbari-releases/releases/download/v26/IlmBari.apk",
+  "releaseUrl": "https://github.com/rifatautomation-rgb/ilmbari-releases/releases/tag/v26"
 }
